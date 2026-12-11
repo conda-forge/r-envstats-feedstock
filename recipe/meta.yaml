@@ -1,4 +1,4 @@
-{% set version = "4.0.0" %}
+{% set version = "4.0.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/EnvStats_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/EnvStats/EnvStats_{{ version }}.tar.gz
-  sha256: 4554094d70c3fb80facb26a689ffa30ed563f41ccdfd2e83e02171ad310e2660
+  sha256: 4b7eddc27357cdc0411b49cca7945cf1daf131a24089eaacd565fee3f98a17f5
 
 build:
   noarch: generic
