@@ -3,6 +3,22 @@ About r-envstats-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-envstats-feedstock/blob/main/LICENSE.txt)
 
+
+About r-envstats
+----------------
+
+Home: https://alexkowa.github.io/EnvStats/
+
+Package license: GPL-3.0-or-later
+
+Summary: Graphical and statistical analyses of environmental data, with  focus on analyzing chemical concentrations and physical parameters, usually in  the context of mandated environmental monitoring.  Major environmental  statistical methods found in the literature and regulatory guidance documents,  with extensive help that explains what these methods do, how to use them,  and where to find them in the literature.  Numerous built-in data sets from  regulatory guidance documents and environmental statistics literature.  Includes  scripts reproducing analyses presented in the book "EnvStats: An R Package for  Environmental Statistics" (Millard, 2013, Springer, ISBN 978-1-4614-8455-4,  <http://www.springer.com/book/9781461484554>).
+
+
+Development: https://github.com/alexkowa/EnvStats
+
+About r-envstats
+----------------
+
 Home: https://alexkowa.github.io/EnvStats/
 
 Package license: GPL-3.0-or-later
@@ -17,11 +33,43 @@ Current build status
 
 
 <table><tr>
-    <td>All platforms:</td>
+    <td>GitHub Actions</td>
     <td>
       <a href="https://github.com/conda-forge/r-envstats-feedstock/actions/workflows/conda-build.yml">
         <img src="https://github.com/conda-forge/r-envstats-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
       </a>
+    </td>
+  </tr>
+    
+  <tr>
+    <td>Azure</td>
+    <td>
+      <details>
+        <summary>
+          <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=5736&branchName=main">
+            <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/r-envstats-feedstock?branchName=main">
+          </a>
+        </summary>
+        <table>
+          <thead><tr><th>Variant</th><th>Status</th></tr></thead>
+          <tbody><tr>
+              <td>osx_64_r_base4.5</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=5736&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/r-envstats-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_r_base4.5" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_64_r_base4.6</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=5736&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/r-envstats-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_r_base4.6" alt="variant">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
     </td>
   </tr>
 </table>
