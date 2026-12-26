@@ -12,22 +12,38 @@ source:
   sha256: 4b7eddc27357cdc0411b49cca7945cf1daf131a24089eaacd565fee3f98a17f5
 
 build:
-  noarch: generic
   number: 1
   rpaths:
     - lib/R/lib/
     - lib/
+  missing_dso_whitelist:
+    - '*/R.dll'        # [win]
+    - '*/Rblas.dll'    # [win]
+    - '*/Rlapack.dll'  # [win]
 
 requirements:
   build:
+    - {{ compiler('c') }}              # [not win]
+    - {{ compiler('m2w64_c') }}        # [win]
+    - {{ compiler('cxx') }}            # [not win]
+    - {{ compiler('m2w64_cxx') }}      # [win]
+    - {{ posix }}filesystem        # [win]
+    - {{ posix }}make
+    - {{ posix }}sed               # [win]
+    - {{ posix }}coreutils         # [win]
+    - {{ posix }}zip               # [win]
+    - cross-r-base {{ r_base }}    # [build_platform != target_platform]
+  host:
     - r-base
     - r-mass
+    - r-rcpp
     - r-ggplot2
     - r-nortest
   run:
     - r-base
     - r-mass
     - r-ggplot2
+    - r-rcpp
     - r-nortest
 
 test:
